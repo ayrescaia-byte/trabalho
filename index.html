@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Trabalho - Programação de Aplicações</title>
+     <script src="script.js"></script>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Trabalho</h1>
+
+    <h2>Questão 1</h2>
+
+    <button onclick="saudacao()">Clique aqui</button>
+
+    <p id="mensagem"></p>
+
+
+    <h2>Questão 2</h2>
+
+    <button onclick="mudarCor('red')">Vermelho</button>
+    <button onclick="mudarCor('blue')">Azul</button>
+    <button onclick="mudarCor('green')">Verde</button>
+
+
+    <h2>Questão 3</h2>
+
+    <input type="number" id="numero1" placeholder="Primeiro número">
+    <input type="number" id="numero2" placeholder="Segundo número">
+
+    <button onclick="somar()">Somar</button>
+
+    <p id="resultadoSoma"></p>
+
+
+    <h2>Questão 4</h2>
+
+    <input type="number" id="idade" placeholder="Digite sua idade">
+
+    <button onclick="verificarIdade()">Verificar</button>
+
+    <p id="resultadoIdade"></p>
+
+
+    <h2>Questão 5</h2>
+
+    <input type="number" id="peso" placeholder="Peso em kg">
+    <input type="number" id="altura" placeholder="Altura em metros">
+
+    <button onclick="calcularIMC()">Calcular IMC</button>
+
+    <p id="resultadoIMC"></p>
+
+
+    <h2>Questão 6</h2>
+
+    <form onsubmit="validarFormulario(event)">
+
+        <input type="text" id="nome" placeholder="Nome">
+        <br><br>
+
+        <input type="email" id="email" placeholder="E-mail">
+        <br><br>
+
+        <input type="password" id="senha" placeholder="Senha">
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <p id="resultadoFormulario"></p>
+
+
+    <h2>Questão 7</h2>
+
+<img src="img1.jpg.jpg"
+     width="100"
+     onclick="mostrarImagem(this.src)">
+
+<img src="img2.jpg"
+     width="100"
+     onclick="mostrarImagem(this.src)">
+
+<img src="img3.jpg"
+     width="100"
+     onclick="mostrarImagem(this.src)">
+
+<img src="img4.jpg"
+     width="100"
+     onclick="mostrarImagem(this.src)">
+
+<br><br>
+
+<img id="imagemGrande" width="400">
+
+    <h2>Questão 8</h2>
+
+    <input type="text" id="usuario" placeholder="Usuário:xavier">
+    <input type="password" id="senhaLogin" placeholder="Senha:jean">
+
+    <button onclick="login()">Entrar</button>
+
+    <p id="resultadoLogin"></p>
+
+
+   
+
+</body>
+</html>
